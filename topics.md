@@ -235,6 +235,7 @@
 - [rust](#rust)
 - [sass](#sass)
 - [scala](#scala)
+- [science](#science)
 - [scikit-learn](#scikit-learn)
 - [security](#security)
 - [security-tools](#security-tools)
@@ -5473,6 +5474,11 @@
 ## scala 
 
 - [pantsbuild/pants](https://github.com/pantsbuild/pants) - The Pants Build System
+
+## science 
+
+- [Future-House/paper-qa](https://github.com/Future-House/paper-qa) - High accuracy RAG for answering questions from scientific documents with citations
+- [OmenApps/django-pint-field](https://github.com/OmenApps/django-pint-field) - Store, validate, and convert physical quantities in Django using Pint.
 
 ## scikit-learn 
 
