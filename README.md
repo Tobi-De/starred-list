@@ -1241,7 +1241,7 @@
 - [kalekseev/django-extra-checks](https://github.com/kalekseev/django-extra-checks) - Collection of useful checks for Django Checks Framework
 - [tonybaloney/pytest-subinterpreter](https://github.com/tonybaloney/pytest-subinterpreter) - Run pytest inside a sub interpreter
 - [temporalio/sdk-python](https://github.com/temporalio/sdk-python) - Temporal Python SDK
-- [miguelgrinberg/greenletio](https://github.com/miguelgrinberg/greenletio) - Asyncio integration with sync code using greenlets.
+- [miguelgrinberg/greenletio](https://github.com/miguelgrinberg/greenletio) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/greenletio
 - [andrewgodwin/django-stator](https://github.com/andrewgodwin/django-stator) - A state machine-based background worker system for Django
 - [microsoft/picologging](https://github.com/microsoft/picologging) - An optimized logging library for Python
 - [tonybaloney/subinterpreter-web](https://github.com/tonybaloney/subinterpreter-web) - 
